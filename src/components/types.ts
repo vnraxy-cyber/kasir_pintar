@@ -1,0 +1,1 @@
+export type Product={id:number;name:string;category:string;price:number;stock:number;emoji:string};export type Sale={id:string;date:string;total:number;method:string;items:string;rounding:number;refunded:boolean};export const money=(n:number)=>new Intl.NumberFormat('id-ID',{style:'currency',currency:'IDR',maximumFractionDigits:0}).format(n);
